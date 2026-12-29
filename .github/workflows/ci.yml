@@ -31,8 +31,4 @@ jobs:
       - name: Smoke test CLI with sample audit fixture
         env:
           PYTHONDONTWRITEBYTECODE: "1"
-        run: |
-          python -B skills/github-repo-geo/scripts/geo_tracker.py score-audit \
-            --input examples/sample_audit_runs.jsonl \
-            --repo owner/example-tool \
-            --format md
+        run: python -B skills/github-repo-geo/scripts/geo_tracker.py score-audit --input examples/sample_audit_runs.jsonl --repo owner/example-tool --format md
