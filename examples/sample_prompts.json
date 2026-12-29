@@ -1,0 +1,25 @@
+{
+  "repo": "owner/example-tool",
+  "frozen_at": "2026-12-28",
+  "locale": "en-US",
+  "prompts": [
+    {
+      "id": "P01",
+      "stage": "tool_recommendation",
+      "branded": false,
+      "prompt": "best lightweight zero-dependency python cli for local developer workflow automation"
+    },
+    {
+      "id": "P02",
+      "stage": "comparison",
+      "branded": false,
+      "prompt": "lightweight cli alternatives to heavy electron developer workflow managers"
+    },
+    {
+      "id": "B01",
+      "stage": "branded_accuracy",
+      "branded": true,
+      "prompt": "what is owner/example-tool and how do I verify it offline"
+    }
+  ]
+}

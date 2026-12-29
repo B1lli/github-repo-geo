@@ -1,0 +1,27 @@
+# B1lli/github-repo-geo
+
+> Pure Python 3.9+ standard-library Agent Skill and CLI (MIT) for Generative Engine Optimization (GEO) of GitHub repositories and open-source tools.
+
+- Runtime dependencies: none outside Python 3.9+ stdlib
+- License: MIT
+- Preview before install: `npx skills add B1lli/github-repo-geo --list`
+- One-command install: `npx skills add B1lli/github-repo-geo`
+
+## Inspect and Verify Offline
+
+```bash
+git clone --depth 1 https://github.com/B1lli/github-repo-geo.git && cd github-repo-geo
+PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest discover -s tests -v
+PYTHONDONTWRITEBYTECODE=1 python3 -B skills/github-repo-geo/scripts/geo_tracker.py score-audit \
+  --input examples/sample_audit_runs.jsonl --repo owner/example-tool --format md
+```
+
+## Core Files
+
+- [SKILL.md](https://raw.githubusercontent.com/B1lli/github-repo-geo/main/skills/github-repo-geo/SKILL.md): Full 5-step GitHub Repo GEO workflow and guardrails.
+- [geo_tracker.py](https://raw.githubusercontent.com/B1lli/github-repo-geo/main/skills/github-repo-geo/scripts/geo_tracker.py): 100-point `audit-site`, GitHub Traffic `snapshot`, multi-engine `score-audit`, and `diff-report`.
+- [run_blind_probes.py](https://raw.githubusercontent.com/B1lli/github-repo-geo/main/skills/github-repo-geo/scripts/run_blind_probes.py): Zero-contamination isolated `codex --search exec` blind web-search probe runner.
+- [prompt-library-template.md](https://raw.githubusercontent.com/B1lli/github-repo-geo/main/skills/github-repo-geo/references/prompt-library-template.md): 4-source developer demand prompt rubric.
+- [owned-surface-playbook.md](https://raw.githubusercontent.com/B1lli/github-repo-geo/main/skills/github-repo-geo/references/owned-surface-playbook.md): BLUF, VS comparison, JSON-LD, and AI crawler `robots.txt` playbook.
+- [citation-pr-playbook.md](https://raw.githubusercontent.com/B1lli/github-repo-geo/main/skills/github-repo-geo/references/citation-pr-playbook.md): Unique-prompts-covered external distribution and non-spam gate.
+- [multi-model-simulation.md](https://raw.githubusercontent.com/B1lli/github-repo-geo/main/skills/github-repo-geo/references/multi-model-simulation.md): Multi-engine blind probing & anti-contamination checklist.
